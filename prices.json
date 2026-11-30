@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-11-27",
+  "asOf": "2026-11-30",
   "phase": "장마감",
-  "label": "2026-11-27 장마감",
+  "label": "2026-11-30 장마감",
   "baseDate": "2026-11-16",
   "base": {
     "0015B0": 13945,
@@ -22,168 +22,168 @@
     "402970": 15520
   },
   "source": "naver-finance",
-  "generatedAt": "2026-11-27T16:13:33+09:00",
+  "generatedAt": "2026-11-30T16:13:57+09:00",
   "count": 16,
   "items": [
     {
       "code": "0015B0",
       "name": "KoAct 미국나스닥성장기업액티브",
-      "price": 12970,
-      "prevClose": 12610,
-      "change": 360,
-      "changeRate": 2.85,
+      "price": 13005,
+      "prevClose": 12970,
+      "change": 35,
+      "changeRate": 0.27,
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-11-27T16:13:22+09:00"
+      "tradedAt": "2026-11-30T16:13:23+09:00"
     },
     {
       "code": "133690",
       "name": "TIGER 미국나스닥100",
-      "price": 158625,
-      "prevClose": 155660,
-      "change": 2965,
-      "changeRate": 1.9,
+      "price": 158870,
+      "prevClose": 158625,
+      "change": 245,
+      "changeRate": 0.15,
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-11-27T16:13:22+09:00"
+      "tradedAt": "2026-11-30T16:13:24+09:00"
     },
     {
       "code": "367380",
       "name": "ACE 미국나스닥100",
-      "price": 27265,
-      "prevClose": 26770,
-      "change": 495,
-      "changeRate": 1.85,
+      "price": 27315,
+      "prevClose": 27265,
+      "change": 50,
+      "changeRate": 0.18,
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-11-27T16:13:21+09:00"
+      "tradedAt": "2026-11-30T16:13:23+09:00"
     },
     {
       "code": "446720",
       "name": "SOL 미국배당다우존스",
-      "price": 13705,
-      "prevClose": 13720,
-      "change": -15,
-      "changeRate": -0.11,
+      "price": 13695,
+      "prevClose": 13705,
+      "change": -10,
+      "changeRate": -0.07,
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-11-27T16:13:22+09:00"
+      "tradedAt": "2026-11-30T16:13:23+09:00"
     },
     {
       "code": "458730",
       "name": "TIGER 미국배당다우존스",
-      "price": 14990,
-      "prevClose": 14980,
-      "change": 10,
-      "changeRate": 0.07,
+      "price": 14945,
+      "prevClose": 14990,
+      "change": -45,
+      "changeRate": -0.3,
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-11-27T16:13:22+09:00"
+      "tradedAt": "2026-11-30T16:13:24+09:00"
     },
     {
       "code": "490090",
       "name": "TIGER 미국AI빅테크10",
-      "price": 13800,
-      "prevClose": 13500,
-      "change": 300,
-      "changeRate": 2.22,
+      "price": 13680,
+      "prevClose": 13800,
+      "change": -120,
+      "changeRate": -0.87,
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-11-27T16:13:19+09:00"
+      "tradedAt": "2026-11-30T16:13:21+09:00"
     },
     {
       "code": "476030",
       "name": "SOL 미국나스닥100",
-      "price": 15025,
-      "prevClose": 14760,
-      "change": 265,
-      "changeRate": 1.8,
+      "price": 15055,
+      "prevClose": 15025,
+      "change": 30,
+      "changeRate": 0.2,
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-11-27T16:13:21+09:00"
+      "tradedAt": "2026-11-30T16:13:23+09:00"
     },
     {
       "code": "490490",
       "name": "SOL 미국배당미국채혼합50",
-      "price": 10860,
-      "prevClose": 10890,
-      "change": -30,
-      "changeRate": -0.28,
+      "price": 10795,
+      "prevClose": 10860,
+      "change": -65,
+      "changeRate": -0.6,
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-11-27T16:13:20+09:00"
+      "tradedAt": "2026-11-30T16:13:22+09:00"
     },
     {
       "code": "379810",
       "name": "KODEX 미국나스닥100",
-      "price": 23690,
-      "prevClose": 23245,
-      "change": 445,
-      "changeRate": 1.91,
+      "price": 23725,
+      "prevClose": 23690,
+      "change": 35,
+      "changeRate": 0.15,
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-11-27T16:13:23+09:00"
+      "tradedAt": "2026-11-30T16:13:24+09:00"
     },
     {
       "code": "278530",
       "name": "KODEX 200TR",
-      "price": 27835,
-      "prevClose": 26750,
-      "change": 1085,
-      "changeRate": 4.06,
+      "price": 29610,
+      "prevClose": 27835,
+      "change": 1775,
+      "changeRate": 6.38,
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-11-27T16:13:23+09:00"
+      "tradedAt": "2026-11-30T16:13:24+09:00"
     },
     {
       "code": "229200",
       "name": "KODEX 코스닥150",
-      "price": 11925,
-      "prevClose": 10850,
-      "change": 1075,
-      "changeRate": 9.91,
+      "price": 12370,
+      "prevClose": 11925,
+      "change": 445,
+      "changeRate": 3.73,
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-11-27T16:13:15+09:00"
+      "tradedAt": "2026-11-30T16:13:22+09:00"
     },
     {
       "code": "426030",
       "name": "TIME 미국나스닥100액티브",
-      "price": 34390,
-      "prevClose": 33450,
-      "change": 940,
-      "changeRate": 2.81,
+      "price": 34580,
+      "prevClose": 34390,
+      "change": 190,
+      "changeRate": 0.55,
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-11-27T16:13:22+09:00"
+      "tradedAt": "2026-11-30T16:13:23+09:00"
     },
     {
       "code": "226490",
       "name": "KODEX 코스피",
-      "price": 50915,
-      "prevClose": 48560,
-      "change": 2355,
-      "changeRate": 4.85,
+      "price": 53845,
+      "prevClose": 50915,
+      "change": 2930,
+      "changeRate": 5.75,
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-11-27T16:13:21+09:00"
+      "tradedAt": "2026-11-30T16:13:22+09:00"
     },
     {
       "code": "0162Z0",
       "name": "RISE 삼성전자SK하이닉스채권혼합50",
-      "price": 11165,
-      "prevClose": 10855,
-      "change": 310,
-      "changeRate": 2.86,
+      "price": 11600,
+      "prevClose": 11165,
+      "change": 435,
+      "changeRate": 3.9,
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-11-27T16:13:23+09:00"
+      "tradedAt": "2026-11-30T16:13:24+09:00"
     },
     {
       "code": "396500",
       "name": "TIGER 반도체TOP10",
-      "price": 24410,
-      "prevClose": 22995,
-      "change": 1415,
-      "changeRate": 6.15,
+      "price": 26505,
+      "prevClose": 24410,
+      "change": 2095,
+      "changeRate": 8.58,
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-11-27T16:13:22+09:00"
+      "tradedAt": "2026-11-30T16:13:24+09:00"
     },
     {
       "code": "402970",
       "name": "ACE 미국배당다우존스",
-      "price": 15235,
-      "prevClose": 15240,
-      "change": -5,
-      "changeRate": -0.03,
+      "price": 15220,
+      "prevClose": 15235,
+      "change": -15,
+      "changeRate": -0.1,
       "marketStatus": "CLOSE",
-      "tradedAt": "2026-11-27T16:13:19+09:00"
+      "tradedAt": "2026-11-30T16:13:21+09:00"
     }
   ]
 }
