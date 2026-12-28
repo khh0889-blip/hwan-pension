@@ -807,10 +807,12 @@ const ACCT_ORDER = ['p1','irp','dc'];
 const BASE_RET = {ndx:9, ndxg:9, ai:9, div:7, bond:5, tdf:7, krx:7, safe:3, semi:9, cash:0.5};
 const BASE_DIV = {ndx:0, ndxg:0, ai:0, div:3.5, bond:0, tdf:0, krx:0, safe:0, semi:0, cash:0};
 
-/* 계좌 표시 총액이 항목 합계와 다를 때 그 차이(원)를 계좌 카드·총액에 더한다.
-   2026-12-28 KB DC형 스샷은 항목별 값만 있어(계좌 총액 화면 없음) 보정 없이 항목 합계를 그대로 쓴다. */
-const ACCT_FIX = {};
-const ACCT_SUMMARY = {};
+/* 계좌 표시 총액이 항목 합계와 다를 때 그 차이(원)를 계좌 표시·도넛·시뮬레이터에 더한다.
+   KB DC형은 2026-12-27 KB 앱 '운용 현황' 총액(원금 56,684,919원 · 총 평가액 67,210,494원 · +10,525,575원, +18.57%)을
+   공식 값으로 쓰고, 항목별 화면 금액 합계(66,889,378원)와의 차이 321,116원을 ACCT_FIX로 보정한다.
+   항목 합계가 12-28 시세 등으로 바뀌면 그 변화량은 ACCT_SUMMARY의 공식 총액에 그대로 더해진다. */
+const ACCT_FIX = {dc: {ev: 321116}};
+const ACCT_SUMMARY = {dc: {ev: 67210494, buy: 56684919}};
 
 /* 2026-12-28 화면 기준(연금저축계좌(신)·개인IRP·KB국민은행 퇴직연금 DC형). 매입/평가 금액은 금융사 표시값 그대로 보관합니다. */
 const ORIGINAL = [
@@ -1436,8 +1438,8 @@ function renderHoldings(){
       '<button class="btn sm ghost" type="button" data-act="addacct" data-acct="' + acct + '" aria-label="' + ACCT[acct] + ' 종목 추가">＋</button></div>';
     if (acct === 'dc') {
       html += fix.ev
-        ? '<div class="groupNote">항목 합계 ' + won(hs.reduce((a,h) => a + h.eval, 0)) + ' · 계좌 표시 ' + won(sum) + ' (차이 ' + won(fix.ev) + '은 전일 기준가·매매중).</div>'
-        : '<div class="groupNote">2026-12-28 KB 앱 화면의 항목별 금액 합계예요. 상장 ETF는 전일 평가액에 최신 시세 변동을 반영했어요.</div>';
+        ? '<div class="groupNote">2026-12-27 KB 앱 총액 기준(원금 56,684,919원 · +18.57%)이에요. 항목 합계 ' + won(hs.reduce((a,h) => a + h.eval, 0)) + ' · 계좌 표시 ' + won(sum) + ' (차이 ' + won(fix.ev) + '은 항목별 금액과 KB 앱 총액의 기준 차이, 상장 ETF는 12-28 시세 변동을 자동 반영).</div>'
+        : '<div class="groupNote">2026-12-27 KB 앱 총액 기준이에요. 상장 ETF는 12-28 시세 변동을 자동 반영해요.</div>';
     }
     if (!hs.length) html += '<div class="emptyBox">' + ACCT[acct] + ' 종목이 없습니다.</div>';
     hs.forEach(h => {
