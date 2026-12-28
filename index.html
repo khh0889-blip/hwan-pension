@@ -470,7 +470,7 @@ select.inp{appearance:none;background-image:linear-gradient(45deg,transparent 50
 <div class="quoteBar">
   <div class="qbIn">
     <span class="qDot" id="quoteDot"></span>
-    <div class="qText" id="quoteText">시세 기준: <b>2026-11-16</b> (장마감) <small>· 상장 ETF 종가 자동 반영</small></div>
+    <div class="qText" id="quoteText">시세 기준: <b>2026-12-28</b> (장중) <small>· 상장 ETF 종가 자동 반영</small></div>
     <button class="qBtn" id="btnQuote" type="button" aria-label="시세 새로고침">
       <svg viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 1 1-2.5-6"/><path d="M20.7 4.4v4.9h-4.9"/></svg><span>시세 새로고침</span>
     </button>
@@ -513,7 +513,7 @@ select.inp{appearance:none;background-image:linear-gradient(45deg,transparent 50
       </div>
 
       <div class="card js-acct">
-        <div class="secHead"><h2>계좌별 현황</h2><span class="hint" id="asOfHint">2026-11-16 기준</span></div>
+        <div class="secHead"><h2>계좌별 현황</h2><span class="hint" id="asOfHint">2026-12-28 기준</span></div>
         <ul class="acctGrid" id="acctGrid"></ul>
       </div>
 
@@ -813,17 +813,17 @@ const BASE_DIV = {ndx:0, ndxg:0, ai:0, div:3.5, bond:0, tdf:0, krx:0, safe:0, se
 const ACCT_FIX = {dc: {ev: 73840}};
 const ACCT_SUMMARY = {dc: {ev: 67485997, buy: 55716439}};
 
-/* 2026-11-16 화면 기준. 매입/평가 금액은 금융사 표시값 그대로 보관합니다. */
+/* 2026-12-28 화면 기준(연금저축계좌(신)·개인IRP, 장중 실시간). 매입/평가 금액은 금융사 표시값 그대로 보관합니다. */
 const ORIGINAL = [
-  {id:'h1', acct:'p1',  cat:'ndxg', kind:'etf', name:'KoAct 미국나스닥성장기업액티브', qty:107,  avg:20787,  price:13945, buy:2224070,  eval:1491986},
-  {id:'h2', acct:'p1',  cat:'ndx',  kind:'etf', name:'TIGER 미국나스닥100',           qty:19,   avg:164828, price:163050, buy:3131517,  eval:3097726},
-  {id:'h3', acct:'p1',  cat:'ndx',  kind:'etf', name:'ACE 미국나스닥100',             qty:838,  avg:23611,  price:28040, buy:19784350, eval:23496035},
-  {id:'h4', acct:'p1',  cat:'div',  kind:'etf', name:'SOL 미국배당다우존스',          qty:1104, avg:11409,  price:13995, buy:12594895, eval:15449515},
-  {id:'h5', acct:'p1',  cat:'div',  kind:'etf', name:'TIGER 미국배당다우존스',        qty:1576, avg:12460,  price:15295, buy:19635210, eval:24103409},
-  {id:'h6', acct:'p1',  cat:'ai',   kind:'etf', name:'TIGER 미국AI빅테크10',          qty:188,  avg:14541,  price:14290, buy:2733565,  eval:2686326},
-  {id:'h7', acct:'irp', cat:'div',  kind:'etf', name:'SOL 미국배당다우존스',          qty:135,  avg:12200,  price:13995, buy:1647064,  eval:1889325},
-  {id:'h8', acct:'irp', cat:'ndx',  kind:'etf', name:'SOL 미국나스닥100',             qty:158,  avg:15741,  price:15465, buy:2487040,  eval:2443470},
-  {id:'h9', acct:'irp', cat:'bond', kind:'etf', name:'SOL 미국배당미국채혼합50',     qty:185,  avg:10573,  price:10865, buy:1956055,  eval:2010025},
+  {id:'h1', acct:'p1',  cat:'ndxg', kind:'etf', name:'KoAct 미국나스닥성장기업액티브', qty:107,  avg:20787,  price:14675, buy:2224070,  eval:1570093},
+  {id:'h2', acct:'p1',  cat:'ndx',  kind:'etf', name:'TIGER 미국나스닥100',           qty:19,   avg:164828, price:164550, buy:3131517,  eval:3126226},
+  {id:'h3', acct:'p1',  cat:'ndx',  kind:'etf', name:'ACE 미국나스닥100',             qty:842,  avg:23630,  price:28300, buy:19894910, eval:23827099},
+  {id:'h4', acct:'p1',  cat:'div',  kind:'etf', name:'SOL 미국배당다우존스',          qty:1104, avg:11409,  price:13590, buy:12594895, eval:15002411},
+  {id:'h5', acct:'p1',  cat:'div',  kind:'etf', name:'TIGER 미국배당다우존스',        qty:1576, avg:12460,  price:14830, buy:19635210, eval:23370595},
+  {id:'h6', acct:'p1',  cat:'ai',   kind:'etf', name:'TIGER 미국AI빅테크10',          qty:188,  avg:14541,  price:13900, buy:2733565,  eval:2613009},
+  {id:'h7', acct:'irp', cat:'div',  kind:'etf', name:'SOL 미국배당다우존스',          qty:135,  avg:12200,  price:13590, buy:1647064,  eval:1834650},
+  {id:'h8', acct:'irp', cat:'ndx',  kind:'etf', name:'SOL 미국나스닥100',             qty:239,  avg:15524,  price:15600, buy:3710210,  eval:3728400},
+  {id:'h9', acct:'irp', cat:'bond', kind:'etf', name:'SOL 미국배당미국채혼합50',     qty:230,  avg:10601,  price:10760, buy:2438260,  eval:2474800},
 
   /* --- KB국민은행 퇴직연금 DC형 (펌드·예금·현금성) --- */
   {id:'d1',  acct:'dc', cat:'ndx',  kind:'fund', name:'KB스타미국나스닥100인덱스(H)C-퇴직E', buy:11082148, eval:15161409},
@@ -957,7 +957,7 @@ function defaultState(){
     tab: '1',
     holdings: holdings,
     buys: [],
-    sim: {age: 40, retireAge: 60, infl: 2, real: false, target: 750000, taxRate: 16.5, dcMonthly: 300000},
+    sim: {age: 40, retireAge: 60, infl: 2, real: false, target: 750000, taxRate: 13.2, dcMonthly: 300000},
     pen: {wret: 4.0, band: '55', living: 2000000, override: null},
     tax: {year: 2026, data: {}}
   };
@@ -1271,7 +1271,10 @@ function applyQuotes(data){
     const px = +q.price || 0;
     if (!(px > 0)) return;
     if (h.kind !== 'fund' && h.acct !== 'dc' && +h.qty > 0) {
-      const ev = r0(+h.qty * px);
+      /* 시세가 이미 화면에 들어 있는 현재가와 같으면 금융사 화면의 평가금액을 그대로 두고,
+         시세가 바뀌었을 때만 수량×새 종가로 다시 계산한다. */
+      const samePrice = (+h.price === px);
+      const ev = (samePrice && +h.eval > 0) ? r0(+h.eval) : r0(+h.qty * px);
       if (+h.price !== px || +h.eval !== ev) changed++;
       h.price = px;
       h.eval = ev;
@@ -2131,7 +2134,7 @@ function bind(){
   $('btnAddHold').addEventListener('click', () => openEditModal(null));
   $('btnResetHold').addEventListener('click', () => {
     openModal('<div class="modalHead"><h3>원본 9종목으로 되돌리기</h3><button class="x" type="button" data-close>×</button></div>' +
-      '<p class="hint">수정·추가한 종목이 모두 사라지고 2026-11-16 기준 9종목·매수 기록이 초기화됩니다. 월 적립 배분은 지금 목표 금액 기준으로 다시 나눕니다.</p>' +
+      '<p class="hint">수정·추가한 종목이 모두 사라지고 2026-12-28 기준 9종목·매수 기록이 초기화됩니다. 월 적립 배분은 지금 목표 금액 기준으로 다시 나눕니다.</p>' +
       modalActions('취소', '되돌리기', 'mOk'));
     $('mOk').addEventListener('click', () => { state.buys = []; resetHoldings(true); closeModal(); renderAll(); save(); toast('원본 9종목으로 되돌렸어요'); });
   });
